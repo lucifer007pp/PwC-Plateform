@@ -1,0 +1,777 @@
+2026-08-22 21:14:00 | DEBUG    | pwc_platform                        | Logger configured. DEBUG_MODE=True | log file=D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\logs\debug.log
+2026-08-22 21:14:00 | DEBUG    | pwc_platform.__main__               | Starting application. args=Namespace(debug=False, demo=True)
+2026-08-22 21:14:00 | DEBUG    | pwc_platform.app.database           | Initializing database schema at D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:14:00 | INFO     | pwc_platform.app.database           | Database schema ready at D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:14:00 | INFO     | pwc_platform.__main__               | Loading demo data...
+2026-08-22 21:14:00 | WARNING  | pwc_platform.app.database           | Resetting database at D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db (all data will be lost)
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | Initializing database schema at D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:14:01 | INFO     | pwc_platform.app.database           | Database schema ready at D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:14:01 | INFO     | pwc_platform.app.database           | Database reset complete
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.services.client_service | create_client called with name=Acme Manufacturing
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.services.client_service | Validating client input: name='Acme Manufacturing' industry='Manufacturing' email='cfo@acme.com'
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:14:01 | INFO     | pwc_platform.app.services.client_service | Client created: id=1 name=Acme Manufacturing
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.services.client_service | create_client called with name=Globex Retail
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.services.client_service | Validating client input: name='Globex Retail' industry='Retail' email='finance@globex.com'
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:14:01 | INFO     | pwc_platform.app.services.client_service | Client created: id=2 name=Globex Retail
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.services.consultant_service | create_consultant called with name=Alice Chen role=Manager
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.services.consultant_service | Validating consultant: name='Alice Chen' role='Manager' dept='Audit' rate=150.0 email='alice.chen@firm.com'
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:14:01 | INFO     | pwc_platform.app.services.consultant_service | Consultant created: id=1 name=Alice Chen role=Manager
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.services.consultant_service | create_consultant called with name=Bob Smith role=Senior Associate
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.services.consultant_service | Validating consultant: name='Bob Smith' role='Senior Associate' dept='Advisory' rate=110.0 email='bob.smith@firm.com'
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:14:01 | INFO     | pwc_platform.app.services.consultant_service | Consultant created: id=2 name=Bob Smith role=Senior Associate
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.services.engagement_service | create_engagement called: client_id=1 title=FY2026 Statutory Audit type=Audit budget=50000
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.services.client_service | get_client called with client_id=1
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.services.consultant_service | get_consultant id=1
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:14:01 | INFO     | pwc_platform.app.services.engagement_service | Engagement created: id=1 title=FY2026 Statutory Audit client_id=1
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.services.engagement_service | create_engagement called: client_id=2 title=Digital Transformation Advisory type=Advisory budget=80000
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.services.client_service | get_client called with client_id=2
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.services.consultant_service | get_consultant id=2
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:14:01 | INFO     | pwc_platform.app.services.engagement_service | Engagement created: id=2 title=Digital Transformation Advisory client_id=2
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.services.billing_service | log_time engagement_id=1 consultant_id=1 hours=8 billable=True
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.services.engagement_service | get_engagement id=1
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.services.consultant_service | get_consultant id=1
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:14:01 | INFO     | pwc_platform.app.services.billing_service | Time entry logged: id=1 engagement_id=1 consultant_id=1 hours=8
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.services.billing_service | log_time engagement_id=1 consultant_id=1 hours=6 billable=True
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.services.engagement_service | get_engagement id=1
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.services.consultant_service | get_consultant id=1
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:14:01 | INFO     | pwc_platform.app.services.billing_service | Time entry logged: id=2 engagement_id=1 consultant_id=1 hours=6
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.services.billing_service | log_time engagement_id=2 consultant_id=2 hours=7 billable=True
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.services.engagement_service | get_engagement id=2
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.services.consultant_service | get_consultant id=2
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:14:01 | INFO     | pwc_platform.app.services.billing_service | Time entry logged: id=3 engagement_id=2 consultant_id=2 hours=7
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.services.billing_service | generate_invoice engagement_id=1
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.services.engagement_service | get_engagement id=1
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.services.billing_service | calculate_billable_amount engagement_id=1
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.services.billing_service | calculate_billable_amount engagement_id=1 -> 2100.00 (from 2 entries)
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:14:01 | INFO     | pwc_platform.app.services.billing_service | Invoice generated: id=1 engagement_id=1 amount=2100.00 due=2026-09-21
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.services.risk_analytics | assess_engagement_risk engagement_id=1
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.services.engagement_service | get_engagement id=1
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.services.billing_service | calculate_billable_amount engagement_id=1
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.services.billing_service | calculate_billable_amount engagement_id=1 -> 2100.00 (from 2 entries)
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.services.risk_analytics | Budget risk for engagement_id=1: spend=2100.00 budget=50000.00 -> score=2.80
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.services.risk_analytics | Schedule risk for engagement_id=1: elapsed=229/115 days -> score=100.00
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.services.billing_service | list_time_entries engagement_id=1
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.services.billing_service | list_time_entries returning 2 records
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.services.risk_analytics | Staffing concentration risk for engagement_id=1: max_share=1.00 -> score=100.00
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.services.risk_analytics | Composite risk for engagement_id=1: budget=2.80 schedule=100.00 concentration=100.00 -> composite=61.12 (High)
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:14:01 | INFO     | pwc_platform.app.services.risk_analytics | Risk assessment saved: id=1 engagement_id=1 score=61.12 level=High
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.services.risk_analytics | assess_engagement_risk engagement_id=2
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.services.engagement_service | get_engagement id=2
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.services.billing_service | calculate_billable_amount engagement_id=2
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.services.billing_service | calculate_billable_amount engagement_id=2 -> 770.00 (from 1 entries)
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.services.risk_analytics | Budget risk for engagement_id=2: spend=770.00 budget=80000.00 -> score=0.64
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.services.risk_analytics | Schedule risk for engagement_id=2: elapsed=202/181 days -> score=100.00
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.services.billing_service | list_time_entries engagement_id=2
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.services.billing_service | list_time_entries returning 1 records
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.services.risk_analytics | Staffing concentration risk for engagement_id=2: max_share=1.00 -> score=100.00
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.services.risk_analytics | Composite risk for engagement_id=2: budget=0.64 schedule=100.00 concentration=100.00 -> composite=60.26 (High)
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:14:01 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:14:01 | INFO     | pwc_platform.app.services.risk_analytics | Risk assessment saved: id=2 engagement_id=2 score=60.26 level=High
+2026-08-22 21:14:01 | INFO     | pwc_platform.__main__               | Demo data loaded successfully.
+2026-08-22 21:14:55 | DEBUG    | pwc_platform                        | Logger configured. DEBUG_MODE=True | log file=D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\logs\debug.log
+2026-08-22 21:14:56 | DEBUG    | pwc_platform.__main__               | Starting application. args=Namespace(debug=False, demo=False)
+2026-08-22 21:14:56 | DEBUG    | pwc_platform.app.database           | Initializing database schema at D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:14:56 | INFO     | pwc_platform.app.database           | Database schema ready at D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:15:31 | DEBUG    | pwc_platform.app.services.client_service | list_clients called
+2026-08-22 21:15:31 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:15:31 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:15:31 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:15:31 | DEBUG    | pwc_platform.app.services.client_service | list_clients returning 2 records
+2026-08-22 21:15:41 | DEBUG    | pwc_platform.app.services.client_service | list_clients called
+2026-08-22 21:15:41 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:15:41 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:15:41 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:15:41 | DEBUG    | pwc_platform.app.services.client_service | list_clients returning 2 records
+2026-08-22 21:16:42 | DEBUG    | pwc_platform.app.services.consultant_service | create_consultant called with name=mmm role=Senior manager
+2026-08-22 21:16:42 | DEBUG    | pwc_platform.app.services.consultant_service | Validating consultant: name='mmm' role='Senior manager' dept='Audit' rate=10.0 email='pal@gmail.com'
+2026-08-22 21:16:42 | WARNING  | pwc_platform.__main__               | Handled application error in CLI: Invalid role 'Senior manager'. Must be one of ['Associate', 'Director', 'Manager', 'Partner', 'Senior Associate', 'Senior Manager']
+2026-08-22 21:16:54 | DEBUG    | pwc_platform.app.services.billing_service | generate_invoice engagement_id=102
+2026-08-22 21:16:54 | DEBUG    | pwc_platform.app.services.engagement_service | get_engagement id=102
+2026-08-22 21:16:54 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:16:54 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:16:54 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:16:54 | WARNING  | pwc_platform.app.services.engagement_service | Engagement not found: id=102
+2026-08-22 21:16:54 | WARNING  | pwc_platform.__main__               | Handled application error in CLI: No engagement with id=102
+2026-08-22 21:17:06 | DEBUG    | pwc_platform.app.services.reporting_service | Building firm_revenue_summary
+2026-08-22 21:17:06 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:17:06 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:17:06 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:17:06 | INFO     | pwc_platform.app.services.reporting_service | firm_revenue_summary: {'total_invoiced': 2100.0, 'total_paid': 0, 'total_outstanding': 2100.0, 'engagement_count': 2, 'client_count': 2}
+2026-08-22 21:32:17 | INFO     | pwc_platform.__main__               | Application interrupted by user (KeyboardInterrupt)
+2026-08-22 21:32:36 | DEBUG    | pwc_platform                        | Logger configured. DEBUG_MODE=True | log file=D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\logs\debug.log
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.__main__               | Starting application. args=Namespace(debug=False, demo=True)
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | Initializing database schema at D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:32:36 | INFO     | pwc_platform.app.database           | Database schema ready at D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:32:36 | INFO     | pwc_platform.__main__               | Loading demo data...
+2026-08-22 21:32:36 | WARNING  | pwc_platform.app.database           | Resetting database at D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db (all data will be lost)
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | Initializing database schema at D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:32:36 | INFO     | pwc_platform.app.database           | Database schema ready at D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:32:36 | INFO     | pwc_platform.app.database           | Database reset complete
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.services.client_service | create_client called with name=Acme Manufacturing
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.services.client_service | Validating client input: name='Acme Manufacturing' industry='Manufacturing' email='cfo@acme.com'
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:32:36 | INFO     | pwc_platform.app.services.client_service | Client created: id=1 name=Acme Manufacturing
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.services.client_service | create_client called with name=Globex Retail
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.services.client_service | Validating client input: name='Globex Retail' industry='Retail' email='finance@globex.com'
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:32:36 | INFO     | pwc_platform.app.services.client_service | Client created: id=2 name=Globex Retail
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.services.consultant_service | create_consultant called with name=Alice Chen role=Manager
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.services.consultant_service | Validating consultant: name='Alice Chen' role='Manager' dept='Audit' rate=150.0 email='alice.chen@firm.com'
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:32:36 | INFO     | pwc_platform.app.services.consultant_service | Consultant created: id=1 name=Alice Chen role=Manager
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.services.consultant_service | create_consultant called with name=Bob Smith role=Senior Associate
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.services.consultant_service | Validating consultant: name='Bob Smith' role='Senior Associate' dept='Advisory' rate=110.0 email='bob.smith@firm.com'
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:32:36 | INFO     | pwc_platform.app.services.consultant_service | Consultant created: id=2 name=Bob Smith role=Senior Associate
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.services.engagement_service | create_engagement called: client_id=1 title=FY2026 Statutory Audit type=Audit budget=50000
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.services.client_service | get_client called with client_id=1
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.services.consultant_service | get_consultant id=1
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:32:36 | INFO     | pwc_platform.app.services.engagement_service | Engagement created: id=1 title=FY2026 Statutory Audit client_id=1
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.services.engagement_service | create_engagement called: client_id=2 title=Digital Transformation Advisory type=Advisory budget=80000
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.services.client_service | get_client called with client_id=2
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.services.consultant_service | get_consultant id=2
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:32:36 | INFO     | pwc_platform.app.services.engagement_service | Engagement created: id=2 title=Digital Transformation Advisory client_id=2
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.services.billing_service | log_time engagement_id=1 consultant_id=1 hours=8 billable=True
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.services.engagement_service | get_engagement id=1
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.services.consultant_service | get_consultant id=1
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:32:36 | INFO     | pwc_platform.app.services.billing_service | Time entry logged: id=1 engagement_id=1 consultant_id=1 hours=8
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.services.billing_service | log_time engagement_id=1 consultant_id=1 hours=6 billable=True
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.services.engagement_service | get_engagement id=1
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.services.consultant_service | get_consultant id=1
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:32:36 | INFO     | pwc_platform.app.services.billing_service | Time entry logged: id=2 engagement_id=1 consultant_id=1 hours=6
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.services.billing_service | log_time engagement_id=2 consultant_id=2 hours=7 billable=True
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.services.engagement_service | get_engagement id=2
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.services.consultant_service | get_consultant id=2
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:32:36 | INFO     | pwc_platform.app.services.billing_service | Time entry logged: id=3 engagement_id=2 consultant_id=2 hours=7
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.services.billing_service | generate_invoice engagement_id=1
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.services.engagement_service | get_engagement id=1
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.services.billing_service | calculate_billable_amount engagement_id=1
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.services.billing_service | calculate_billable_amount engagement_id=1 -> 2100.00 (from 2 entries)
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:32:36 | INFO     | pwc_platform.app.services.billing_service | Invoice generated: id=1 engagement_id=1 amount=2100.00 due=2026-09-21
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.services.risk_analytics | assess_engagement_risk engagement_id=1
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.services.engagement_service | get_engagement id=1
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.services.billing_service | calculate_billable_amount engagement_id=1
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.services.billing_service | calculate_billable_amount engagement_id=1 -> 2100.00 (from 2 entries)
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.services.risk_analytics | Budget risk for engagement_id=1: spend=2100.00 budget=50000.00 -> score=2.80
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.services.risk_analytics | Schedule risk for engagement_id=1: elapsed=229/115 days -> score=100.00
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.services.billing_service | list_time_entries engagement_id=1
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.services.billing_service | list_time_entries returning 2 records
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.services.risk_analytics | Staffing concentration risk for engagement_id=1: max_share=1.00 -> score=100.00
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.services.risk_analytics | Composite risk for engagement_id=1: budget=2.80 schedule=100.00 concentration=100.00 -> composite=61.12 (High)
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:32:36 | INFO     | pwc_platform.app.services.risk_analytics | Risk assessment saved: id=1 engagement_id=1 score=61.12 level=High
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.services.risk_analytics | assess_engagement_risk engagement_id=2
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.services.engagement_service | get_engagement id=2
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.services.billing_service | calculate_billable_amount engagement_id=2
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.services.billing_service | calculate_billable_amount engagement_id=2 -> 770.00 (from 1 entries)
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.services.risk_analytics | Budget risk for engagement_id=2: spend=770.00 budget=80000.00 -> score=0.64
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.services.risk_analytics | Schedule risk for engagement_id=2: elapsed=202/181 days -> score=100.00
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.services.billing_service | list_time_entries engagement_id=2
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.services.billing_service | list_time_entries returning 1 records
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.services.risk_analytics | Staffing concentration risk for engagement_id=2: max_share=1.00 -> score=100.00
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.services.risk_analytics | Composite risk for engagement_id=2: budget=0.64 schedule=100.00 concentration=100.00 -> composite=60.26 (High)
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:32:36 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:32:36 | INFO     | pwc_platform.app.services.risk_analytics | Risk assessment saved: id=2 engagement_id=2 score=60.26 level=High
+2026-08-22 21:32:36 | INFO     | pwc_platform.__main__               | Demo data loaded successfully.
+2026-08-22 21:33:08 | DEBUG    | pwc_platform                        | Logger configured. DEBUG_MODE=True | log file=D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\logs\debug.log
+2026-08-22 21:33:08 | DEBUG    | pwc_platform.app.database           | Initializing database schema at D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:33:08 | INFO     | pwc_platform.app.database           | Database schema ready at D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:33:08 | DEBUG    | pwc_platform.app.services.client_service | list_clients called
+2026-08-22 21:33:08 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:33:08 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:33:08 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:33:08 | DEBUG    | pwc_platform.app.services.client_service | list_clients returning 2 records
+2026-08-22 21:33:08 | DEBUG    | pwc_platform.app.services.consultant_service | list_consultants department=None
+2026-08-22 21:33:08 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:33:08 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:33:08 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:33:08 | DEBUG    | pwc_platform.app.services.consultant_service | list_consultants returning 2 records
+2026-08-22 21:33:08 | DEBUG    | pwc_platform.app.services.engagement_service | list_engagements client_id=None status=None
+2026-08-22 21:33:08 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:33:08 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:33:08 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:33:08 | DEBUG    | pwc_platform.app.services.engagement_service | list_engagements returning 2 records
+2026-08-22 21:33:08 | DEBUG    | pwc_platform.app.services.reporting_service | Building firm_revenue_summary
+2026-08-22 21:33:08 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:33:08 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:33:08 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:33:08 | INFO     | pwc_platform.app.services.reporting_service | firm_revenue_summary: {'total_invoiced': 2100.0, 'total_paid': 0, 'total_outstanding': 2100.0, 'engagement_count': 2, 'client_count': 2}
+2026-08-22 21:33:19 | DEBUG    | pwc_platform.app.services.client_service | list_clients called
+2026-08-22 21:33:19 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:33:19 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:33:19 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:33:19 | DEBUG    | pwc_platform.app.services.client_service | list_clients returning 2 records
+2026-08-22 21:33:22 | DEBUG    | pwc_platform.app.services.client_service | list_clients called
+2026-08-22 21:33:22 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:33:22 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:33:22 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:33:22 | DEBUG    | pwc_platform.app.services.client_service | list_clients returning 2 records
+2026-08-22 21:34:02 | DEBUG    | pwc_platform.app.services.client_service | create_client called with name=pubali
+2026-08-22 21:34:02 | DEBUG    | pwc_platform.app.services.client_service | Validating client input: name='pubali' industry='piyaji mara' email='pp@gmail.com'
+2026-08-22 21:34:02 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:34:02 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:34:02 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:34:02 | INFO     | pwc_platform.app.services.client_service | Client created: id=3 name=pubali
+2026-08-22 21:34:02 | DEBUG    | pwc_platform.app.services.client_service | list_clients called
+2026-08-22 21:34:02 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:34:02 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:34:02 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:34:02 | DEBUG    | pwc_platform.app.services.client_service | list_clients returning 3 records
+2026-08-22 21:34:25 | DEBUG    | pwc_platform.app.services.consultant_service | list_consultants department=None
+2026-08-22 21:34:25 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:34:25 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:34:25 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:34:25 | DEBUG    | pwc_platform.app.services.consultant_service | list_consultants returning 2 records
+2026-08-22 21:34:30 | DEBUG    | pwc_platform.app.services.client_service | list_clients called
+2026-08-22 21:34:30 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:34:30 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:34:30 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:34:30 | DEBUG    | pwc_platform.app.services.client_service | list_clients returning 3 records
+2026-08-22 21:34:43 | DEBUG    | pwc_platform.app.services.consultant_service | list_consultants department=None
+2026-08-22 21:34:43 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:34:43 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:34:43 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:34:43 | DEBUG    | pwc_platform.app.services.consultant_service | list_consultants returning 2 records
+2026-08-22 21:34:50 | DEBUG    | pwc_platform.app.services.engagement_service | list_engagements client_id=None status=None
+2026-08-22 21:34:50 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:34:50 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:34:50 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:34:50 | DEBUG    | pwc_platform.app.services.engagement_service | list_engagements returning 2 records
+2026-08-22 21:35:23 | DEBUG    | pwc_platform.app.services.reporting_service | Building engagement_summary_report
+2026-08-22 21:35:23 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:35:23 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:35:23 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:35:23 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:35:23 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:35:23 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:35:23 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:35:23 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:35:23 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:35:23 | INFO     | pwc_platform.app.services.reporting_service | engagement_summary_report built with 2 rows
+2026-08-22 21:35:30 | DEBUG    | pwc_platform.app.services.reporting_service | Building firm_revenue_summary
+2026-08-22 21:35:30 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:35:30 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:35:30 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:35:30 | INFO     | pwc_platform.app.services.reporting_service | firm_revenue_summary: {'total_invoiced': 2100.0, 'total_paid': 0, 'total_outstanding': 2100.0, 'engagement_count': 2, 'client_count': 3}
+2026-08-22 21:35:36 | DEBUG    | pwc_platform.app.services.reporting_service | Building engagement_summary_report
+2026-08-22 21:35:36 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:35:36 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:35:36 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:35:36 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:35:36 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:35:36 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:35:36 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:35:36 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:35:36 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:35:36 | INFO     | pwc_platform.app.services.reporting_service | engagement_summary_report built with 2 rows
+2026-08-22 21:38:19 | DEBUG    | pwc_platform.app.services.client_service | list_clients called
+2026-08-22 21:38:19 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:38:19 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:38:19 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:38:19 | DEBUG    | pwc_platform.app.services.client_service | list_clients returning 3 records
+2026-08-22 21:38:19 | DEBUG    | pwc_platform.app.services.consultant_service | list_consultants department=None
+2026-08-22 21:38:19 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:38:19 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:38:19 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:38:19 | DEBUG    | pwc_platform.app.services.consultant_service | list_consultants returning 2 records
+2026-08-22 21:38:19 | DEBUG    | pwc_platform.app.services.engagement_service | list_engagements client_id=None status=None
+2026-08-22 21:38:19 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:38:19 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:38:19 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:38:19 | DEBUG    | pwc_platform.app.services.engagement_service | list_engagements returning 2 records
+2026-08-22 21:38:19 | DEBUG    | pwc_platform.app.services.reporting_service | Building firm_revenue_summary
+2026-08-22 21:38:19 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:38:19 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:38:19 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:38:19 | INFO     | pwc_platform.app.services.reporting_service | firm_revenue_summary: {'total_invoiced': 2100.0, 'total_paid': 0, 'total_outstanding': 2100.0, 'engagement_count': 2, 'client_count': 3}
+2026-08-22 21:41:10 | DEBUG    | pwc_platform.app.services.client_service | list_clients called
+2026-08-22 21:41:10 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:41:10 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:41:10 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:41:10 | DEBUG    | pwc_platform.app.services.client_service | list_clients returning 3 records
+2026-08-22 21:41:47 | DEBUG    | pwc_platform.app.services.client_service | list_clients called
+2026-08-22 21:41:47 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:41:47 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:41:47 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:41:47 | DEBUG    | pwc_platform.app.services.client_service | list_clients returning 3 records
+2026-08-22 21:41:47 | DEBUG    | pwc_platform.app.services.consultant_service | list_consultants department=None
+2026-08-22 21:41:47 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:41:47 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:41:47 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:41:47 | DEBUG    | pwc_platform.app.services.consultant_service | list_consultants returning 2 records
+2026-08-22 21:41:47 | DEBUG    | pwc_platform.app.services.engagement_service | list_engagements client_id=None status=None
+2026-08-22 21:41:47 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:41:47 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:41:47 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:41:47 | DEBUG    | pwc_platform.app.services.engagement_service | list_engagements returning 2 records
+2026-08-22 21:41:47 | DEBUG    | pwc_platform.app.services.reporting_service | Building firm_revenue_summary
+2026-08-22 21:41:47 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:41:47 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:41:47 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:41:47 | INFO     | pwc_platform.app.services.reporting_service | firm_revenue_summary: {'total_invoiced': 2100.0, 'total_paid': 0, 'total_outstanding': 2100.0, 'engagement_count': 2, 'client_count': 3}
+2026-08-22 21:41:49 | DEBUG    | pwc_platform.app.services.client_service | list_clients called
+2026-08-22 21:41:49 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:41:49 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:41:49 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:41:49 | DEBUG    | pwc_platform.app.services.client_service | list_clients returning 3 records
+2026-08-22 21:41:49 | DEBUG    | pwc_platform.app.services.consultant_service | list_consultants department=None
+2026-08-22 21:41:49 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:41:49 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:41:49 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:41:49 | DEBUG    | pwc_platform.app.services.consultant_service | list_consultants returning 2 records
+2026-08-22 21:41:50 | DEBUG    | pwc_platform.app.services.engagement_service | list_engagements client_id=None status=None
+2026-08-22 21:41:50 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:41:50 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:41:50 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:41:50 | DEBUG    | pwc_platform.app.services.engagement_service | list_engagements returning 2 records
+2026-08-22 21:44:30 | DEBUG    | pwc_platform                        | Logger configured. DEBUG_MODE=True | log file=D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\logs\debug.log
+2026-08-22 21:44:31 | DEBUG    | pwc_platform.app.database           | Initializing database schema at D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:44:31 | INFO     | pwc_platform.app.database           | Database schema ready at D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:44:31 | DEBUG    | pwc_platform.app.services.client_service | list_clients called
+2026-08-22 21:44:31 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:44:31 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:44:31 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:44:31 | DEBUG    | pwc_platform.app.services.client_service | list_clients returning 3 records
+2026-08-22 21:44:31 | DEBUG    | pwc_platform.app.services.consultant_service | list_consultants department=None
+2026-08-22 21:44:31 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:44:31 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:44:31 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:44:31 | DEBUG    | pwc_platform.app.services.consultant_service | list_consultants returning 2 records
+2026-08-22 21:44:31 | DEBUG    | pwc_platform.app.services.engagement_service | list_engagements client_id=None status=None
+2026-08-22 21:44:31 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:44:31 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:44:31 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:44:31 | DEBUG    | pwc_platform.app.services.engagement_service | list_engagements returning 2 records
+2026-08-22 21:44:31 | DEBUG    | pwc_platform.app.services.reporting_service | Building firm_revenue_summary
+2026-08-22 21:44:31 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:44:31 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:44:31 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:44:31 | INFO     | pwc_platform.app.services.reporting_service | firm_revenue_summary: {'total_invoiced': 2100.0, 'total_paid': 0, 'total_outstanding': 2100.0, 'engagement_count': 2, 'client_count': 3}
+2026-08-22 21:47:52 | DEBUG    | pwc_platform.app.services.reporting_service | Building engagement_summary_report
+2026-08-22 21:47:52 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:47:52 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:47:52 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:47:52 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:47:52 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:47:52 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:47:52 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:47:52 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:47:52 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:47:52 | INFO     | pwc_platform.app.services.reporting_service | engagement_summary_report built with 2 rows
+2026-08-22 21:47:53 | DEBUG    | pwc_platform.app.services.reporting_service | Building firm_revenue_summary
+2026-08-22 21:47:53 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:47:53 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:47:53 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:47:53 | INFO     | pwc_platform.app.services.reporting_service | firm_revenue_summary: {'total_invoiced': 2100.0, 'total_paid': 0, 'total_outstanding': 2100.0, 'engagement_count': 2, 'client_count': 3}
+2026-08-22 21:48:13 | DEBUG    | pwc_platform.app.services.client_service | list_clients called
+2026-08-22 21:48:13 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:48:13 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:48:13 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:48:13 | DEBUG    | pwc_platform.app.services.client_service | list_clients returning 3 records
+2026-08-22 21:48:13 | DEBUG    | pwc_platform.app.services.consultant_service | list_consultants department=None
+2026-08-22 21:48:13 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:48:13 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:48:13 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:48:13 | DEBUG    | pwc_platform.app.services.consultant_service | list_consultants returning 2 records
+2026-08-22 21:48:13 | DEBUG    | pwc_platform.app.services.engagement_service | list_engagements client_id=None status=None
+2026-08-22 21:48:13 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:48:13 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:48:13 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:48:13 | DEBUG    | pwc_platform.app.services.engagement_service | list_engagements returning 2 records
+2026-08-22 21:48:13 | DEBUG    | pwc_platform.app.services.reporting_service | Building firm_revenue_summary
+2026-08-22 21:48:13 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:48:13 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:48:13 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:48:13 | INFO     | pwc_platform.app.services.reporting_service | firm_revenue_summary: {'total_invoiced': 2100.0, 'total_paid': 0, 'total_outstanding': 2100.0, 'engagement_count': 2, 'client_count': 3}
+2026-08-22 21:48:17 | DEBUG    | pwc_platform.app.services.client_service | list_clients called
+2026-08-22 21:48:17 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:48:17 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:48:17 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:48:17 | DEBUG    | pwc_platform.app.services.client_service | list_clients returning 3 records
+2026-08-22 21:48:45 | DEBUG    | pwc_platform.app.services.client_service | create_client called with name=sayantan
+2026-08-22 21:48:45 | DEBUG    | pwc_platform.app.services.client_service | Validating client input: name='sayantan' industry='chop' email='ss@gmail.com'
+2026-08-22 21:48:45 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:48:45 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:48:45 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:48:45 | INFO     | pwc_platform.app.services.client_service | Client created: id=4 name=sayantan
+2026-08-22 21:48:45 | DEBUG    | pwc_platform.app.services.client_service | list_clients called
+2026-08-22 21:48:45 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:48:45 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:48:45 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:48:45 | DEBUG    | pwc_platform.app.services.client_service | list_clients returning 4 records
+2026-08-22 21:48:51 | DEBUG    | pwc_platform.app.services.client_service | list_clients called
+2026-08-22 21:48:51 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:48:51 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:48:51 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:48:51 | DEBUG    | pwc_platform.app.services.client_service | list_clients returning 4 records
+2026-08-22 21:48:51 | DEBUG    | pwc_platform.app.services.consultant_service | list_consultants department=None
+2026-08-22 21:48:51 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:48:51 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:48:51 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:48:51 | DEBUG    | pwc_platform.app.services.consultant_service | list_consultants returning 2 records
+2026-08-22 21:48:51 | DEBUG    | pwc_platform.app.services.engagement_service | list_engagements client_id=None status=None
+2026-08-22 21:48:51 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:48:51 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:48:51 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:48:51 | DEBUG    | pwc_platform.app.services.engagement_service | list_engagements returning 2 records
+2026-08-22 21:48:51 | DEBUG    | pwc_platform.app.services.reporting_service | Building firm_revenue_summary
+2026-08-22 21:48:51 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:48:51 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:48:51 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:48:51 | INFO     | pwc_platform.app.services.reporting_service | firm_revenue_summary: {'total_invoiced': 2100.0, 'total_paid': 0, 'total_outstanding': 2100.0, 'engagement_count': 2, 'client_count': 4}
+2026-08-22 21:49:01 | DEBUG    | pwc_platform.app.services.client_service | list_clients called
+2026-08-22 21:49:01 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:49:01 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:49:01 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:49:01 | DEBUG    | pwc_platform.app.services.client_service | list_clients returning 4 records
+2026-08-22 21:49:03 | DEBUG    | pwc_platform.app.services.consultant_service | list_consultants department=None
+2026-08-22 21:49:03 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:49:03 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:49:03 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:49:03 | DEBUG    | pwc_platform.app.services.consultant_service | list_consultants returning 2 records
+2026-08-22 21:49:17 | DEBUG    | pwc_platform.app.services.engagement_service | list_engagements client_id=None status=None
+2026-08-22 21:49:17 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:49:17 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:49:17 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:49:17 | DEBUG    | pwc_platform.app.services.engagement_service | list_engagements returning 2 records
+2026-08-22 21:49:21 | DEBUG    | pwc_platform.app.services.engagement_service | list_engagements client_id=None status=None
+2026-08-22 21:49:21 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:49:21 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:49:21 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:49:21 | DEBUG    | pwc_platform.app.services.engagement_service | list_engagements returning 2 records
+2026-08-22 21:49:23 | DEBUG    | pwc_platform.app.services.engagement_service | list_engagements client_id=None status=None
+2026-08-22 21:49:23 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:49:23 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:49:23 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:49:23 | DEBUG    | pwc_platform.app.services.engagement_service | list_engagements returning 2 records
+2026-08-22 21:49:23 | DEBUG    | pwc_platform.app.services.engagement_service | list_engagements client_id=None status=None
+2026-08-22 21:49:23 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:49:23 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:49:23 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:49:23 | DEBUG    | pwc_platform.app.services.engagement_service | list_engagements returning 2 records
+2026-08-22 21:49:23 | DEBUG    | pwc_platform.app.services.engagement_service | list_engagements client_id=None status=None
+2026-08-22 21:49:23 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:49:23 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:49:23 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:49:23 | DEBUG    | pwc_platform.app.services.engagement_service | list_engagements returning 2 records
+2026-08-22 21:49:23 | DEBUG    | pwc_platform.app.services.engagement_service | list_engagements client_id=None status=None
+2026-08-22 21:49:23 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:49:23 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:49:23 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:49:23 | DEBUG    | pwc_platform.app.services.engagement_service | list_engagements returning 2 records
+2026-08-22 21:49:23 | DEBUG    | pwc_platform.app.services.engagement_service | list_engagements client_id=None status=None
+2026-08-22 21:49:23 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:49:23 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:49:23 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:49:23 | DEBUG    | pwc_platform.app.services.engagement_service | list_engagements returning 2 records
+2026-08-22 21:49:24 | DEBUG    | pwc_platform.app.services.engagement_service | list_engagements client_id=None status=None
+2026-08-22 21:49:24 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:49:24 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:49:24 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:49:24 | DEBUG    | pwc_platform.app.services.engagement_service | list_engagements returning 2 records
+2026-08-22 21:49:24 | DEBUG    | pwc_platform.app.services.engagement_service | list_engagements client_id=None status=None
+2026-08-22 21:49:24 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:49:24 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:49:24 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:49:24 | DEBUG    | pwc_platform.app.services.engagement_service | list_engagements returning 2 records
+2026-08-22 21:49:25 | DEBUG    | pwc_platform.app.services.engagement_service | list_engagements client_id=None status=None
+2026-08-22 21:49:25 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:49:25 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:49:25 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:49:25 | DEBUG    | pwc_platform.app.services.engagement_service | list_engagements returning 2 records
+2026-08-22 21:49:25 | DEBUG    | pwc_platform.app.services.engagement_service | list_engagements client_id=None status=None
+2026-08-22 21:49:25 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:49:25 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:49:25 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:49:25 | DEBUG    | pwc_platform.app.services.engagement_service | list_engagements returning 2 records
+2026-08-22 21:49:38 | DEBUG    | pwc_platform.app.services.engagement_service | list_engagements client_id=None status=None
+2026-08-22 21:49:38 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:49:38 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:49:38 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:49:38 | DEBUG    | pwc_platform.app.services.engagement_service | list_engagements returning 2 records
+2026-08-22 21:49:59 | DEBUG    | pwc_platform.app.services.risk_analytics | assess_engagement_risk engagement_id=2
+2026-08-22 21:49:59 | DEBUG    | pwc_platform.app.services.engagement_service | get_engagement id=2
+2026-08-22 21:49:59 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:49:59 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:49:59 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:49:59 | DEBUG    | pwc_platform.app.services.billing_service | calculate_billable_amount engagement_id=2
+2026-08-22 21:49:59 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:49:59 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:49:59 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:49:59 | DEBUG    | pwc_platform.app.services.billing_service | calculate_billable_amount engagement_id=2 -> 770.00 (from 1 entries)
+2026-08-22 21:49:59 | DEBUG    | pwc_platform.app.services.risk_analytics | Budget risk for engagement_id=2: spend=770.00 budget=80000.00 -> score=0.64
+2026-08-22 21:49:59 | DEBUG    | pwc_platform.app.services.risk_analytics | Schedule risk for engagement_id=2: elapsed=202/181 days -> score=100.00
+2026-08-22 21:49:59 | DEBUG    | pwc_platform.app.services.billing_service | list_time_entries engagement_id=2
+2026-08-22 21:49:59 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:49:59 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:49:59 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:49:59 | DEBUG    | pwc_platform.app.services.billing_service | list_time_entries returning 1 records
+2026-08-22 21:49:59 | DEBUG    | pwc_platform.app.services.risk_analytics | Staffing concentration risk for engagement_id=2: max_share=1.00 -> score=100.00
+2026-08-22 21:49:59 | DEBUG    | pwc_platform.app.services.risk_analytics | Composite risk for engagement_id=2: budget=0.64 schedule=100.00 concentration=100.00 -> composite=60.26 (High)
+2026-08-22 21:49:59 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:49:59 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:49:59 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:49:59 | INFO     | pwc_platform.app.services.risk_analytics | Risk assessment saved: id=3 engagement_id=2 score=60.26 level=High
+2026-08-22 21:52:20 | DEBUG    | pwc_platform.app.services.client_service | list_clients called
+2026-08-22 21:52:20 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:52:20 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:52:20 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:52:20 | DEBUG    | pwc_platform.app.services.client_service | list_clients returning 4 records
+2026-08-22 21:52:20 | DEBUG    | pwc_platform.app.services.consultant_service | list_consultants department=None
+2026-08-22 21:52:20 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:52:20 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:52:20 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:52:20 | DEBUG    | pwc_platform.app.services.consultant_service | list_consultants returning 2 records
+2026-08-22 21:52:20 | DEBUG    | pwc_platform.app.services.engagement_service | list_engagements client_id=None status=None
+2026-08-22 21:52:20 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:52:20 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:52:20 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:52:20 | DEBUG    | pwc_platform.app.services.engagement_service | list_engagements returning 2 records
+2026-08-22 21:52:20 | DEBUG    | pwc_platform.app.services.reporting_service | Building firm_revenue_summary
+2026-08-22 21:52:20 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:52:20 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:52:20 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:52:20 | INFO     | pwc_platform.app.services.reporting_service | firm_revenue_summary: {'total_invoiced': 2100.0, 'total_paid': 0, 'total_outstanding': 2100.0, 'engagement_count': 2, 'client_count': 4}
+2026-08-22 21:52:36 | DEBUG    | pwc_platform.app.services.client_service | list_clients called
+2026-08-22 21:52:36 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:52:36 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:52:36 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:52:36 | DEBUG    | pwc_platform.app.services.client_service | list_clients returning 4 records
+2026-08-22 21:52:37 | DEBUG    | pwc_platform.app.services.consultant_service | list_consultants department=None
+2026-08-22 21:52:37 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:52:37 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:52:37 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:52:37 | DEBUG    | pwc_platform.app.services.consultant_service | list_consultants returning 2 records
+2026-08-22 21:52:38 | DEBUG    | pwc_platform.app.services.client_service | list_clients called
+2026-08-22 21:52:38 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:52:38 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:52:38 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:52:38 | DEBUG    | pwc_platform.app.services.client_service | list_clients returning 4 records
+2026-08-22 21:52:38 | DEBUG    | pwc_platform.app.services.consultant_service | list_consultants department=None
+2026-08-22 21:52:38 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:52:38 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:52:38 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:52:38 | DEBUG    | pwc_platform.app.services.consultant_service | list_consultants returning 2 records
+2026-08-22 21:52:38 | DEBUG    | pwc_platform.app.services.engagement_service | list_engagements client_id=None status=None
+2026-08-22 21:52:38 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:52:38 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:52:38 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:52:38 | DEBUG    | pwc_platform.app.services.engagement_service | list_engagements returning 2 records
+2026-08-22 21:52:38 | DEBUG    | pwc_platform.app.services.reporting_service | Building firm_revenue_summary
+2026-08-22 21:52:38 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:52:38 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:52:38 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:52:38 | INFO     | pwc_platform.app.services.reporting_service | firm_revenue_summary: {'total_invoiced': 2100.0, 'total_paid': 0, 'total_outstanding': 2100.0, 'engagement_count': 2, 'client_count': 4}
+2026-08-22 21:52:39 | DEBUG    | pwc_platform.app.services.client_service | list_clients called
+2026-08-22 21:52:39 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:52:39 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:52:39 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:52:39 | DEBUG    | pwc_platform.app.services.client_service | list_clients returning 4 records
+2026-08-22 21:52:40 | DEBUG    | pwc_platform.app.services.consultant_service | list_consultants department=None
+2026-08-22 21:52:40 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:52:40 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:52:40 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:52:40 | DEBUG    | pwc_platform.app.services.consultant_service | list_consultants returning 2 records
+2026-08-22 21:52:41 | DEBUG    | pwc_platform.app.services.engagement_service | list_engagements client_id=None status=None
+2026-08-22 21:52:41 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:52:41 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:52:41 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:52:41 | DEBUG    | pwc_platform.app.services.engagement_service | list_engagements returning 2 records
+2026-08-22 21:52:46 | DEBUG    | pwc_platform.app.services.client_service | list_clients called
+2026-08-22 21:52:46 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:52:46 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:52:46 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:52:46 | DEBUG    | pwc_platform.app.services.client_service | list_clients returning 4 records
+2026-08-22 21:52:46 | DEBUG    | pwc_platform.app.services.consultant_service | list_consultants department=None
+2026-08-22 21:52:46 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:52:46 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:52:46 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:52:46 | DEBUG    | pwc_platform.app.services.consultant_service | list_consultants returning 2 records
+2026-08-22 21:52:46 | DEBUG    | pwc_platform.app.services.engagement_service | list_engagements client_id=None status=None
+2026-08-22 21:52:46 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:52:46 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:52:46 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:52:46 | DEBUG    | pwc_platform.app.services.engagement_service | list_engagements returning 2 records
+2026-08-22 21:52:46 | DEBUG    | pwc_platform.app.services.reporting_service | Building firm_revenue_summary
+2026-08-22 21:52:46 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:52:46 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:52:46 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:52:46 | INFO     | pwc_platform.app.services.reporting_service | firm_revenue_summary: {'total_invoiced': 2100.0, 'total_paid': 0, 'total_outstanding': 2100.0, 'engagement_count': 2, 'client_count': 4}
+2026-08-22 21:52:59 | DEBUG    | pwc_platform.app.services.client_service | list_clients called
+2026-08-22 21:52:59 | DEBUG    | pwc_platform.app.database           | Opening DB connection: D:\vangvosra\PythonProject\PythonProject_pwc\pwc_platform\data\pwc_platform.db
+2026-08-22 21:52:59 | DEBUG    | pwc_platform.app.database           | DB transaction committed
+2026-08-22 21:52:59 | DEBUG    | pwc_platform.app.database           | DB connection closed
+2026-08-22 21:52:59 | DEBUG    | pwc_platform.app.services.client_service | list_clients returning 4 records
